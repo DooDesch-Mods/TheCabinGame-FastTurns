@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.3 - 2026-12-09
+
+### Fixed
+
+- Fix room cards (such as Cellar cards) landing in the wrong spot in multiplayer on game build 26649725. The game's new client position check now runs at the same turn speed as the end of the turn, so it no longer moves the next player's card.
+
 ## 0.1.2 - 2026-10-25
 
 ### Fixed

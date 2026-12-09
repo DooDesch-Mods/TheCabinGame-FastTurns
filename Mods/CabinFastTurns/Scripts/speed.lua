@@ -14,7 +14,12 @@ M.cardDelays = {[113569087]=true,[-661100838]=true,[-473459973]=true,
     [-857181867]=true,[-1441898126]=true,[-325550363]=true,[609643387]=true,[398120949]=true}
 M.thiefDelays = {[825083586]=true,[-1034458098]=true}
 M.catchingUpDelays = {[-1663121935]=true}
-M.roomLayoutDelays = {[1008126462]=true}
+-- After a room card drop the layout waits 5 s before EndPlayerTurn (1008126462)
+-- and, on a parallel branch, 0.1 s plus 5 s before VerifyClientCardPOS_MC
+-- (358219534), which moves the current room card to the dropped transform on
+-- every machine. Both waits scale together so the correction still lands just
+-- after the turn ends instead of on the next player's freshly drawn card.
+M.roomLayoutDelays = {[1008126462]=true,[358219534]=true}
 function M.rate(original,factor)
     assert(type(original)=="number" and original==original and math.abs(original)<math.huge,"original transition rate invalid")
     assert(type(factor)=="number" and factor>0 and factor<math.huge,"speed factor must be finite and positive")
