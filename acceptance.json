@@ -1,9 +1,35 @@
 {
-  "accepted": false,
+  "accepted": true,
   "payload_sha256": "030bb841ba8c7490ec54f81a538f72a862cae221f5fd08cfcb3f0fe6d3c44673",
   "game_build": "26649725",
   "ue4ss": "v3.0.1-1164-g5e627997",
-  "reason": "0.1.3 room card position fix awaits an in-game multiplayer check on build 26649725",
+  "checks": {
+    "single_mod": {
+      "passed": true,
+      "evidence": "Workspace/evidence/nexus-drafts/lan-pairs/fast-013-build26649725: FastTurns 0.1.3 alone (candidate sha256 5105927231b1...) on build 26649725, private-IP host (graphical) and peer (headless). Both loaded the cabin, seated and reached naturalroundready with 2 network players; no CrashContext or dump."
+    },
+    "settings": {
+      "passed": true,
+      "evidence": "Default host speed 2 applied: host and peer UE4SS.log \"round host speed received: 2.0\" at 16:17:31. Settings code unchanged since 0.1.2."
+    },
+    "gameplay": {
+      "passed": true,
+      "evidence": "Workspace/evidence/nexus-drafts/lan-pairs/fast-013-build26649725: room card drop at 2x logs Delay 1008126462 and 358219534 both at 2.5000 s (host 16:29:16), VerifyClientCardPOS_MC on host 16:29:18.649 and peer 16:29:18.660, i.e. right after turn end instead of 5.1 s. Next player's drawn card stayed at the deck spot on both clients. Limitation: the next draw was a non-room card; a Tall Guy event later stalled the round. First turn runs at 1x until the host speed freezes, as in 0.1.2."
+    },
+    "multiplayer": {
+      "passed": true,
+      "evidence": "Workspace/evidence/nexus-drafts/lan-pairs/fast-013-build26649725: host speed multicast reached the peer (2.0, 13 ms apart); VerifyClientCardPOS_MC fired on host (authority) and peer with the same transform. Steam transport not exercised."
+    },
+    "integration": {
+      "passed": true,
+      "evidence": "All original hooks bound on both clients (Delay, SetPlayRate, Play*, Reverse*, CabinFastTurnsSpeed_MC, SetCurrentPlayerTurn). Board overlay unchanged; GameBoard_BP byte-identical on build 26649725 (Workspace/research/fastturns-26649725/asset-diff.json). unittest 48/48, check_lua passed. Other mods not rerun."
+    },
+    "installation": {
+      "passed": true,
+      "evidence": "Isolated install of the candidate archive in Workspace/evidence/nexus-drafts/lan-pairs/fast-013-build26649725; all three overlay companions present. Key lines: Workspace/evidence/fastturns-0.1.3-lan-20261209/key-log-lines.txt."
+    }
+  },
+  "current_scope": "0.1.3 room card position check speed; LAN pair on build 26649725, see limitations in gameplay",
   "previous_acceptance": {
     "accepted": true,
     "payload_sha256": "7a86b1fb5fee0293ae74794f3c9797cd4e455748b3325ae45acd93db5b8d0128",
