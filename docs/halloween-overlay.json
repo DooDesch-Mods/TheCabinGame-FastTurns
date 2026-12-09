@@ -7,5 +7,9 @@
     "CabinFastTurns_P.pak": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd",
     "CabinFastTurns_P.ucas": "68b83a10dbe855d6ba7c054c1bd8a82565f6f92f342164710c3db2a863abce78",
     "CabinFastTurns_P.utoc": "f0185c48da81faa1c325fb75c94800d4d6bb1cf9c508035ec33bc3b718ee14f5"
+  },
+  "compatible_builds": {
+    "26187517": "built from this extraction",
+    "26649725": "GameBoard_BP.uasset/.uexp byte-identical to 26187517; see Workspace/research/fastturns-26649725/asset-diff.json"
   }
 }

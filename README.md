@@ -10,7 +10,7 @@ Speeds up selected table, card and board-piece transitions at 2x by default, inc
 
 ## Installation
 
-Requires UE4SS `v3.0.1-1164-g5e627997`, installed separately. Target game version: Steam build `26187517` (Unreal 5.5).
+Requires UE4SS `v3.0.1-1164-g5e627997`, installed separately. Target game version: Steam build `26649725` (Unreal 5.5).
 
 1. Close the game and install UE4SS.
 2. Copy the archive's `Mods/CabinFastTurns` folder into `the_cabin_game/Binaries/Win64/ue4ss/Mods`.
