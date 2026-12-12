@@ -12,7 +12,7 @@ Requires UE4SS `v3.0.1-1164-g5e627997`, installed separately. Target game versio
 
 1. Close the game and install UE4SS.
 2. Copy the archive's `Mods/CabinFastTurns` folder into `the_cabin_game/Binaries/Win64/ue4ss/Mods`.
-3. Copy the archive's `the_cabin_game/Content/Paks/~mods` files into the same path in your game folder. Keep `CabinFastTurns_P.pak`, `CabinFastTurns_P.utoc` and `CabinFastTurns_P.ucas` together.
+3. Copy the three files from the archive's `the_cabin_game/Content/Paks/~mods` folder (`CabinFastTurns_P.pak`, `CabinFastTurns_P.utoc`, `CabinFastTurns_P.ucas`) into `the_cabin_game/Content/Paks/~mods` in your game folder. Create the `~mods` folder if it does not exist. These files do not go into `ue4ss/Mods`; without them the mod does not work.
 
 Every participating multiplayer client needs both the Lua mod and the overlay container files.
 
