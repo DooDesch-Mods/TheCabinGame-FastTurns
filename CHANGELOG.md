@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.5 - 2026-12-16
+
+### Fixed
+
+- Fix the game board not spawning at round start on the Christmas update (Steam build `27421279`). The board overlay is rebuilt from the updated game board, so the game's new disconnect handling stays intact.
+
 ## 0.1.4 - 2026-12-14
 
 ### Documentation
