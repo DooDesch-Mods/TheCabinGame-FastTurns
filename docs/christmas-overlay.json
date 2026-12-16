@@ -1,0 +1,34 @@
+{
+  "game_build": "27421279",
+  "replaces": "docs/halloween-overlay.json (built from 26187517, byte-identical board on 26649725)",
+  "source_extraction": "Workspace/research/fastturns-27421279/source/receipt-GameBoard_BP-ParentCard-PC_Thief-PC_CatchingUp-CardMapLayout_BP.json",
+  "asset_diff": "Workspace/research/fastturns-27421279/asset-diff.json",
+  "original_exports_preserved": 242,
+  "original_roundtrip_identical": true,
+  "board_functions_added_by_game": [
+    "All6CluesBingo_E",
+    "Check2hrAdvBingo_E",
+    "CurrentlyInTurn_E",
+    "GraveyardWipeBingoCheck_E",
+    "PlayerDisconnect_E"
+  ],
+  "delay_selectors_retained": 32,
+  "delay_selectors_missing": 0,
+  "new_native_delay_sites_left_unscaled": {
+    "GameBoard_BP": {
+      "1230778756": 1.0,
+      "-1200394990": 1.0
+    },
+    "PC_Thief": {
+      "1928679687": 1.5
+    },
+    "CardMapLayout_BP": {
+      "-2009758959": 5.0
+    }
+  },
+  "files": {
+    "CabinFastTurns_P.pak": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd",
+    "CabinFastTurns_P.ucas": "35243943de97f0b7920ed3acd183787459a0f0f127ab0517ecd93fde9674395e",
+    "CabinFastTurns_P.utoc": "aad2118a67ef197a361a9b8d986282b4ce5eb97214924b7b68714e222437467f"
+  }
+}

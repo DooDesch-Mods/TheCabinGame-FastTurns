@@ -1,7 +1,7 @@
 {
   "mod": "CabinFastTurns",
-  "version": "0.1.4",
-  "game_build": "26649725",
+  "version": "0.1.5",
+  "game_build": "27421279",
   "engine": "5.5",
   "ue4ss": "v3.0.1-1164-g5e627997",
   "overlay": true
