@@ -31,3 +31,5 @@ Close the game. Back up `Mods/CabinFastTurns/Scripts/settings.dat` if you want t
 [![DooDesch Mods on Discord](https://mods.doodesch.de/img/card.png)](https://mods.doodesch.de)
 
 Join the DooDesch Mods Discord: update pings, polls on what comes next, and playtests of new mods.
+
+A big thank you to everyone who has endorsed Fast Turns. I work on these in my spare time, and it really makes my day.
